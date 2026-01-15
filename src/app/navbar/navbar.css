@@ -1,5 +1,6 @@
-.fondo-personalizado{
+.fondoGeneral{
     background-color: rgb(39, 39, 39);
+    height: 100vh;
 }
 
 .hover-secciones{
